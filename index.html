@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Quiz Challenge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <div class="welcome-screen">
+            <h1>Global Quiz Challenge</h1>
+            <button id="start-quiz-btn">Start Quiz</button>
+        </div>
+        <div class="quiz-screen" style="display: none;">
+            <div class="scoreboard">
+                <p>Score: <span id="score">0</span></p>
+                <p>High Score: <span id="high-score">0</span></p>
+            </div>
+            <div class="question-container">
+                <h2 id="question"></h2>
+                <div id="options" class="options-container"></div>
+            </div>
+            <div id="feedback" class="feedback"></div>
+            <div id="correct-answer" class="correct-answer"></div>
+        </div>
+        <div class="final-score-screen" style="display: none;">
+            <h1>Quiz Finished!</h1>
+            <p>Your Score: <span id="final-score"></span></p>
+            <p>Achievement: <span id="achievement"></span></p>
+            <p>Prize: <span id="prize"></span></p>
+            <button id="restart-quiz-btn">Restart Quiz</button>
+        </div>
+    </div>
+    <canvas id="confetti"></canvas>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

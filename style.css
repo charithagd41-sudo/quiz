@@ -1,0 +1,134 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(45deg, #f3ec78, #af4261);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.app {
+    width: 90%;
+    max-width: 600px;
+    background: rgba(0, 0, 0, 0.7);
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+}
+
+.welcome-screen h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    animation: fadeIn 2s;
+}
+
+#start-quiz-btn, #restart-quiz-btn {
+    background: #ff9800;
+    color: #fff;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#start-quiz-btn:hover, #restart-quiz-btn:hover {
+    background: #e68a00;
+}
+
+.quiz-screen .scoreboard {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+}
+
+.question-container h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+.options-container .option {
+    background: #444;
+    border: 2px solid #666;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: background 0.3s, border-color 0.3s;
+}
+
+.options-container .option:hover {
+    background: #555;
+    border-color: #888;
+}
+
+.options-container .option.correct {
+    background: #28a745;
+    border-color: #28a745;
+}
+
+.options-container .option.wrong {
+    background: #dc3545;
+    border-color: #dc3545;
+}
+
+.feedback {
+    font-size: 1.2rem;
+    margin-top: 10px;
+    height: 20px;
+}
+
+.correct-answer {
+    font-size: 1rem;
+    margin-top: 10px;
+    height: 20px;
+    color: #28a745;
+}
+
+.final-score-screen h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.final-score-screen p {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+#confetti {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 100;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@media (max-width: 768px) {
+    .app {
+        width: 95%;
+    }
+
+    .welcome-screen h1 {
+        font-size: 2.5rem;
+    }
+
+    .question-container h2 {
+        font-size: 1.5rem;
+    }
+}
